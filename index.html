@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="guessthenumber()">Run</button>
+    <script>
+        function guessthenumber(){
+            let userNumber = prompt("Guess a number between 1-10")
+            console.log(userNumber)
+
+            let randomNumber = Math.floor( Math.random()*10+1)
+            console.log(randomNumber)
+
+          if( randomNumber == userNumber){
+                alert(`✅correct the number was ${randomNumber}` )
+          }
+          else{
+            alert(` ❌incorrect the number was ${randomNumber}`)
+          }
+           guessthenumber()
+        }
+       
+    </script>
+</body>
+</html>
